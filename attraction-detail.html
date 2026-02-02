@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATTRACTION DETAIL | 真夜中遊園地</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <div class="container nav">
+            <a href="/" class="logo">MIDNIGHT PARK</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="/about.html">ABOUT</a></li>
+                    <li><a href="/attractions.html">EXPERIENCE</a></li>
+                    <li><a href="/map.html">MAP</a></li>
+                    <li><a href="/tickets.html">PASS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="swup">
+        <section class="hero" id="attraction-hero" style="height: 60vh;">
+            <div class="container hero-content">
+                <span class="hero-subtitle">DETAILED EXPERIENCE</span>
+                <h1 id="attraction-title" class="hero-title">アトラクション詳細</h1>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="concept-grid">
+                    <div class="concept-text">
+                        <h2 id="attraction-name">銀河疾走コースター</h2>
+                        <p id="attraction-desc">漆黒の闇を、光の速度で駆け抜ける。重力から解放される究極の体験。</p>
+
+                        <div class="glass" style="margin-top: 40px; padding: 30px;">
+                            <h4 style="color: var(--color-accent); margin-bottom: 10px;">スペック</h4>
+                            <ul style="list-style: none; color: var(--text-secondary);">
+                                <li>走行距離: 1,800m</li>
+                                <li>最高到達点: 55m</li>
+                                <li>最高速度: 110km/h</li>
+                                <li>体験時間: 約3分</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="concept-image-container">
+                        <img id="attraction-img" src="/assets/images/attraction_1_pro.png" alt="Detail"
+                            class="concept-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="transition-overlay"></div>
+    <script type="module" src="/main.js"></script>
+    <script>
+        // Simple logic to fill content based on URL param
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const type = params.get('type');
+
+            const data = {
+                coaster: {
+                    title: '銀河疾走コースター',
+                    desc: '最新鋭のリニアモーター技術を用いた、音速の遊泳。星々の間を縫うように走る軌道は、まさに宇宙旅行そのものです。',
+                    img: '/assets/images/attraction_1_pro.png'
+                },
+                wheel: {
+                    title: '天文時計の大観覧車',
+                    desc: '静寂の空をゆっくりと巡る、巨大な時計仕掛け。各キャビンには望遠鏡が備え付けられ、月のクレーターまで鮮明に望めます。',
+                    img: '/assets/images/attraction_2_pro.png'
+                },
+                carousel: {
+                    title: '幻獣たちの円舞曲',
+                    desc: '霧の深い森の中に現れる、伝説の獣たち。彼らの背に乗れば、古の時代へとタイムスリップするような感覚に陥ることでしょう。',
+                    img: '/assets/images/attraction_3_pro.png'
+                }
+            };
+
+            if (type && data[type]) {
+                document.title = data[type].title + ' | 真夜中遊園地';
+                document.getElementById('attraction-title').textContent = data[type].title;
+                document.getElementById('attraction-name').textContent = data[type].title;
+                document.getElementById('attraction-desc').textContent = data[type].desc;
+                document.getElementById('attraction-img').src = data[type].img;
+                document.getElementById('attraction-hero').style.backgroundImage = `linear-gradient(rgba(2, 2, 10, 0.4), rgba(2, 2, 10, 0.8)), url(${data[type].img})`;
+            }
+        });
+    </script>
+</body>
+
+</html>

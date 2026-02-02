@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TICKETS | 真夜中遊園地</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <div class="container nav">
+            <a href="/" class="logo">MIDNIGHT PARK</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="/about.html">ABOUT</a></li>
+                    <li><a href="/attractions.html">EXPERIENCE</a></li>
+                    <li><a href="/map.html">MAP</a></li>
+                    <li><a href="/tickets.html">PASS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="swup">
+        <section class="section">
+            <div class="container" style="max-width: 900px;">
+                <div class="section-header">
+                    <span class="section-label">ADMISSION</span>
+                    <h1>真夜中への招待状</h1>
+                </div>
+
+                <div class="concept-grid" style="gap: 40px; margin-bottom: 60px;">
+                    <div class="concept-image-container">
+                        <img src="/assets/images/ticket_pro.png" alt="Ticket Premium" class="concept-img">
+                    </div>
+                    <div class="concept-text">
+                        <h2 style="font-size: 2rem;">MIDNIGHT PASS</h2>
+                        <p>一夜限りの幻想体験を、あなたに。入園とすべてのアトラクション利用が含まれます。</p>
+                        <div style="font-size: 2.5rem; color: var(--color-accent); font-weight: 700; margin: 20px 0;">
+                            ¥4,800 <small style="font-size: 1rem; color: var(--text-muted);">/ Person</small></div>
+                    </div>
+                </div>
+
+                <div class="glass" style="padding: 60px;">
+                    <form id="ticket-form" style="display: grid; gap: 30px;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <label
+                                    style="display: block; margin-bottom: 10px; color: var(--text-secondary);">ご来園予定日</label>
+                                <input type="date"
+                                    style="width: 100%; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); color: white; border-radius: 8px;">
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; margin-bottom: 10px; color: var(--text-secondary);">人数</label>
+                                <select
+                                    style="width: 100%; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); color: white; border-radius: 8px;">
+                                    <option>1名</option>
+                                    <option>2名</option>
+                                    <option>3名</option>
+                                    <option>4名以上</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; margin-bottom: 10px; color: var(--text-secondary);">お名前</label>
+                            <input type="text" placeholder="MIDNIGHT TARO"
+                                style="width: 100%; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); color: white; border-radius: 8px;">
+                        </div>
+                        <button type="submit" class="btn-pro"
+                            style="justify-content: center; width: 100%; border: none; cursor: pointer;">予約を確定する</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="transition-overlay"></div>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

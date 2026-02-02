@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PARK MAP | 真夜中遊園地</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <div class="container nav">
+            <a href="/" class="logo">MIDNIGHT PARK</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="/about.html">ABOUT</a></li>
+                    <li><a href="/attractions.html">EXPERIENCE</a></li>
+                    <li><a href="/map.html">MAP</a></li>
+                    <li><a href="/tickets.html">PASS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="swup">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">NAVIGATE THE NIGHT</span>
+                    <h1>園内マップ</h1>
+                </div>
+
+                <div class="glass"
+                    style="padding: 20px; position: relative; overflow: hidden; border-radius: var(--radius-l);">
+                    <img src="/assets/images/map_pro.png" alt="Midnight Park Map"
+                        style="width: 100%; height: auto; border-radius: calc(var(--radius-l) - 10px);">
+                    <div style="position: absolute; top: 30%; left: 15%;" class="map-pin" data-target="coaster">
+                        <span>●</span></div>
+                    <div style="position: absolute; top: 20%; left: 70%;" class="map-pin" data-target="wheel">
+                        <span>●</span></div>
+                    <div style="position: absolute; top: 70%; left: 60%;" class="map-pin" data-target="carousel">
+                        <span>●</span></div>
+                </div>
+
+                <div class="pro-grid" style="margin-top: 60px;">
+                    <div class="glass" style="padding: 30px;">
+                        <h3 style="color: var(--color-primary); margin-bottom: 15px;">Area A: Cosmic Sky</h3>
+                        <p>最新鋭の絶叫マシンが集まるエリア。銀河疾走コースターはこちら。</p>
+                    </div>
+                    <div class="glass" style="padding: 30px;">
+                        <h3 style="color: var(--color-accent); margin-bottom: 15px;">Area B: Ancient Clock</h3>
+                        <p>静寂と天文学がテーマのエリア。大観覧車を中心とした神秘的な空間。</p>
+                    </div>
+                    <div class="glass" style="padding: 30px;">
+                        <h3 style="color: var(--color-secondary); margin-bottom: 15px;">Area C: Fantasy Mist</h3>
+                        <p>幻獣たちが息づく深い森。メリーゴーランドや幻想的な庭園が広がります。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="transition-overlay"></div>
+    <script type="module" src="/main.js"></script>
+    <style>
+        .map-pin {
+            color: var(--color-primary);
+            font-size: 2rem;
+            cursor: pointer;
+            filter: drop-shadow(0 0 10px var(--color-primary));
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.8;
+            }
+
+            50% {
+                transform: scale(1.2);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 0.8;
+            }
+        }
+    </style>
+</body>
+
+</html>
